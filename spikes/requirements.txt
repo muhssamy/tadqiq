@@ -1,0 +1,8 @@
+# Spike-only dependencies. Not tadqiq runtime dependencies.
+azure-identity>=1.17
+azure-keyvault-secrets>=4.8
+requests>=2.31
+deltalake>=0.25
+pyarrow>=15
+mssql-python>=0.13
+pandas>=2
