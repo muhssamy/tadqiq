@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tadqiq"
+dynamic = ["version"]
+description = "Data-quality checks for deployed Power BI / Fabric semantic models."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "muhssamy" }]
+keywords = ["power-bi", "fabric", "semantic-model", "data-quality", "dax"]
+classifiers = [
+  "Development Status :: 1 - Planning",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/muhssamy/tadqiq"
+Source = "https://github.com/muhssamy/tadqiq"
+
+[tool.hatch.version]
+path = "src/tadqiq/__init__.py"
